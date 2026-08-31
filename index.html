@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ДДЮТ — Новая глава</title>
+  <meta name="description" content="Проект обновления Дворца детского и юношеского творчества в Чебоксарах. Сохраняем главное. Добавляем новое." />
+  <meta name="theme-color" content="#000000" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+
+    <header class="nav-bar">
+      <a href="#top" class="nav-brand">
+        <span class="nav-brand-name">ДДЮТ</span>
+        <span class="nav-brand-sub">Чебоксары · 1936—2026+</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Разделы">
+        <a href="#future">Будущее</a>
+        <a href="#architecture">Архитектура</a>
+        <a href="#history">История</a>
+        <a href="#education">Образование</a>
+        <a href="#roadmap">Этапы</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#future" class="nav-cta">Смотреть проект</a>
+        <button type="button" id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+          <svg class="icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line></svg>
+          <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" width="20" height="20" hidden><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+        </button>
+      </div>
+
+      <div id="mobile-nav" class="mobile-nav-panel">
+        <nav class="mobile-nav-links" aria-label="Мобильная навигация">
+          <a href="#future">Будущее</a>
+          <a href="#architecture">Архитектура</a>
+          <a href="#history">История</a>
+          <a href="#education">Образование</a>
+          <a href="#roadmap">Этапы</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+
+      <section id="top" class="hero">
+        <div class="photo-shell hero-frame">
+          <img src="images/future.jpg" alt="Проект будущего Дворца и благоустройства территории" width="2400" height="1333" fetchpriority="high" decoding="async" />
+          <div class="photo-scrim"></div>
+          <div class="hero-overlay">
+            <div>
+              <p class="kicker mb-4">Проект обновления · Чебоксары</p>
+              <h1 class="display-title">ДДЮТ.<br />Новая глава.</h1>
+            </div>
+            <a href="#future" class="hero-cta">Смотреть будущее <span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-meta">
+          <span>Президентский бульвар, 14</span>
+          <span>90 лет истории</span>
+          <span>2026+</span>
+        </div>
+      </section>
+
+      <section class="copy-section intro-section">
+        <div class="reveal">
+          <p class="kicker">01 / О проекте</p>
+          <h2 class="headline mt-6">Сохраняем главное.<br />Добавляем новое.</h2>
+          <p class="lead mt-7">Дворец сохраняет знакомый образ и получает новые пространства для детей, занятий и городских событий.</p>
+        </div>
+      </section>
+
+      <section id="future" class="copy-section compare-copy-section">
+        <div class="reveal">
+          <p class="kicker">02 / Сейчас → будущее</p>
+          <h2 class="headline mt-6">Посмотрите,<br />что изменится.</h2>
+          <p class="lead mt-6">Потяните разделитель — слева сегодня, справа проект обновления.</p>
+        </div>
+      </section>
+
+      <div class="compare-wrap">
+        <div class="compare-labels">
+          <span class="compare-label">Сейчас</span>
+          <span class="compare-label">Будущее</span>
+        </div>
+        <div id="compare-frame" class="compare-frame" role="slider" aria-label="Сравнить Дворец сейчас и в будущем" aria-valuemin="0" aria-valuemax="100" aria-valuenow="52" tabindex="0">
+          <img class="compare-after" src="images/future.jpg" alt="Проект будущего Дворца и благоустройства" width="2400" height="1333" draggable="false" decoding="async" />
+          <div id="compare-before-wrap" class="compare-before-wrap" style="width:52%">
+            <img id="compare-before-img" src="images/lader3.jpg" alt="Дворец детского и юношеского творчества сегодня" width="2400" height="1599" draggable="false" style="width:192.3%" decoding="async" />
+          </div>
+          <div id="compare-handle" class="compare-handle" style="left:52%">
+            <span class="compare-knob"><span class="sr-only">Перетащить</span><span aria-hidden="true">‹ ›</span></span>
+          </div>
+        </div>
+        <div class="compare-caption">
+          <span>Слева — Дворец сегодня.</span>
+          <span>Справа — проект обновления.</span>
+        </div>
+      </div>
+
+      <section class="stats-section">
+        <div class="reveal">
+          <p class="kicker mb-10 text-center">03 / Основные параметры</p>
+          <div class="stats-grid">
+            <article>
+              <p class="stat-value">12 600<span class="suffix">+</span></p>
+              <p class="stat-label">м² работ и новых пространств</p>
+            </article>
+            <article>
+              <p class="stat-value">5 000</p>
+              <p class="stat-label">м² нового корпуса</p>
+            </article>
+            <article>
+              <p class="stat-value">3 600</p>
+              <p class="stat-label">м² зелёных террас</p>
+            </article>
+            <article>
+              <p class="stat-value">4 000<span class="suffix">+</span></p>
+              <p class="stat-label">м² модернизации</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pt">
+        <div class="photo-shell photo-shell-attach">
+          <div class="reveal">
+            <img src="images/future-night.jpg" alt="Будущий Дворец вечером" width="2400" height="1369" class="photo-tall" loading="lazy" decoding="async" />
+            <div class="photo-scrim-soft"></div>
+            <div class="future-night-overlay">
+              <p class="kicker">Новая среда</p>
+              <h2 class="display-title mt-3">Пространство<br />для будущего.</h2>
+            </div>
+          </div>
+        </div>
+        <div class="feature-band">
+          <div><span class="feature-n">01</span><span class="feature-t">Историческая башня сохраняется</span></div>
+          <div><span class="feature-n">02</span><span class="feature-t">Новый корпус около 5 000 м²</span></div>
+          <div><span class="feature-n">03</span><span class="feature-t">Лестница к воде — 111 м</span></div>
+          <div><span class="feature-n">04</span><span class="feature-t">Безбарьерный маршрут — около 300 м</span></div>
+          <div><span class="feature-n">05</span><span class="feature-t">Смотровые площадки</span></div>
+          <div><span class="feature-n">06</span><span class="feature-t">Зелёные террасы</span></div>
+        </div>
+      </section>
+
+      <section id="architecture" class="copy-section compare-copy-section">
+        <div class="reveal">
+          <p class="kicker">04 / Архитектура</p>
+          <h2 class="headline mt-6">Город.<br />Дворец. Залив.</h2>
+          <p class="lead mt-6">Новые маршруты соединят Дворец с набережной.</p>
+        </div>
+      </section>
+
+      <section class="two-photos">
+        <div class="reveal photo-card">
+          <img src="images/new-corpus.jpg" alt="Новый корпус и благоустройство" width="2400" height="1519" class="photo-pair" loading="lazy" decoding="async" />
+          <div class="photo-scrim-soft"></div>
+          <p class="photo-card-caption"><b>01</b> Новый корпус</p>
+        </div>
+        <div class="reveal photo-card">
+          <img src="images/two-photos-second.jpg" alt="Дворец вечером после благоустройства" width="2400" height="1374" class="photo-pair" loading="lazy" decoding="async" />
+          <div class="photo-scrim-soft"></div>
+          <p class="photo-card-caption"><b>02</b> Вечерний вид</p>
+        </div>
+      </section>
+
+      <section class="section-mt" aria-labelledby="slope-title">
+        <div class="slope-stage">
+          <img src="images/staircase.jpg" alt="Склон Дворца, зелёные террасы и лестница к заливу" width="2400" height="1371" loading="lazy" decoding="async" />
+          <div class="slope-copy">
+            <p class="kicker">06 / В будущем</p>
+            <h2 id="slope-title" class="headline mt-4">Склон становится<br /><span class="text-accent">частью города.</span></h2>
+          </div>
+        </div>
+      </section>
+
+      <section id="history" class="content-section">
+        <div class="reveal history-head">
+          <div>
+            <p class="kicker">07 / История</p>
+            <h2 class="headline mt-6">90 лет.<br />Тысячи историй.</h2>
+          </div>
+          <p class="history-lead">От Дома пионеров 1936 года до проекта нового поколения.</p>
+        </div>
+        <div class="timeline">
+          <div class="reveal"><article class="timeline-row"><div class="timeline-year">1936</div><div class="timeline-dot"></div><h3>Начало</h3></article></div>
+          <div class="reveal"><article class="timeline-row"><div class="timeline-year">1940</div><div class="timeline-dot"></div><h3>Пионерский актив</h3></article></div>
+          <div class="reveal"><article class="timeline-row"><div class="timeline-year">1953</div><div class="timeline-dot"></div><h3>Техническое творчество</h3></article></div>
+          <div class="reveal"><article class="timeline-row"><div class="timeline-year">1976</div><div class="timeline-dot"></div><h3>40 лет</h3></article></div>
+          <div class="reveal"><article class="timeline-row"><div class="timeline-year">1986</div><div class="timeline-dot"></div><h3>Новое здание</h3></article></div>
+          <div class="reveal"><article class="timeline-row"><div class="timeline-year">2004</div><div class="timeline-dot"></div><h3>Новые события</h3></article></div>
+          <div class="reveal"><article class="timeline-row"><div class="timeline-year">2017—2019</div><div class="timeline-dot"></div><h3>Новые технологии</h3></article></div>
+          <div class="reveal"><article class="timeline-row"><div class="timeline-year">2026+</div><div class="timeline-dot timeline-dot-future"></div><h3>Следующая глава</h3></article></div>
+        </div>
+        <div class="archive-gallery">
+          <div class="reveal archive-card">
+            <img src="images/archive-building.jpg" alt="Дворец, архивное фото" loading="lazy" decoding="async" />
+            <p class="archive-caption">Дворец, 1980-е</p>
+          </div>
+          <div class="reveal archive-card">
+            <img src="images/archive-parade.jpg" alt="Праздничный смотр у Дворца, 1988 год" loading="lazy" decoding="async" />
+            <p class="archive-caption">Праздничный смотр, 1988</p>
+          </div>
+          <div class="reveal archive-card">
+            <img src="images/archive-aerial.jpg" alt="Дворец над Чебоксарским заливом" loading="lazy" decoding="async" />
+            <p class="archive-caption">Дворец над заливом</p>
+          </div>
+        </div>
+      </section>
+
+      <div class="reveal photo-shell">
+        <img src="images/overview.jpg" alt="Генеральный план будущей территории" width="2400" height="2400" class="photo-tall" loading="lazy" decoding="async" />
+        <div class="photo-scrim-soft"></div>
+        <div class="masterplan-overlay">
+          <p class="kicker">Территория</p>
+          <h2 class="headline mt-3">Маршрут<br />к заливу.</h2>
+        </div>
+      </div>
+
+      <section id="education" class="content-section">
+        <div class="reveal copy-section" style="padding-block:0">
+          <p class="kicker">08 / Образование</p>
+          <h2 class="headline mt-6">От кружка<br />к проекту.</h2>
+          <p class="lead mt-6">Новые пространства для занятий, технологий и встреч.</p>
+        </div>
+        <div class="education-grid">
+          <div class="reveal"><article class="education-card"><span class="card-number">01</span><h3>Личная траектория</h3></article></div>
+          <div class="reveal"><article class="education-card"><span class="card-number">02</span><h3>Одарённые дети</h3></article></div>
+          <div class="reveal"><article class="education-card"><span class="card-number">03</span><h3>Профессия</h3></article></div>
+          <div class="reveal"><article class="education-card"><span class="card-number">04</span><h3>Новые технологии</h3></article></div>
+          <div class="reveal"><article class="education-card"><span class="card-number">05</span><h3>Спорт</h3></article></div>
+          <div class="reveal"><article class="education-card"><span class="card-number">06</span><h3>Место для общения</h3></article></div>
+        </div>
+      </section>
+
+      <section class="open-city">
+        <div class="reveal open-city-photo">
+          <img src="images/open-city.jpg" alt="Открытая территория Дворца вечером" width="2400" height="1385" loading="lazy" decoding="async" />
+        </div>
+        <div class="reveal open-city-info">
+          <p class="kicker">09 / Открытый город</p>
+          <h2 class="headline mt-5">Не только<br />во время занятий.</h2>
+          <div class="open-city-points">
+            <div><b>Амфитеатр</b><span>События и встречи.</span></div>
+            <div><b>Спорт</b><span>Активный отдых.</span></div>
+            <div><b>Маршрут</b><span>Дворец и набережная.</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="roadmap" class="content-section">
+        <div class="reveal copy-section" style="padding-block:0">
+          <p class="kicker">10 / Этапы</p>
+          <h2 class="headline mt-6">Обновление<br />поэтапно.</h2>
+          <p class="lead mt-6">От обследования и проектирования до новой среды.</p>
+        </div>
+        <div class="roadmap-grid">
+          <div class="reveal"><article class="roadmap-item"><span class="card-number">III–IV кв. 2026</span><h3>Проектный офис</h3></article></div>
+          <div class="reveal"><article class="roadmap-item"><span class="card-number">I–II кв. 2027</span><h3>Первая очередь</h3></article></div>
+          <div class="reveal"><article class="roadmap-item"><span class="card-number">2027–2028</span><h3>Обновление</h3></article></div>
+          <div class="reveal"><article class="roadmap-item"><span class="card-number">2028–2029</span><h3>Проверка решений</h3></article></div>
+          <div class="reveal"><article class="roadmap-item"><span class="card-number">2029–2030</span><h3>Новая среда</h3></article></div>
+        </div>
+      </section>
+
+      <section class="closing">
+        <div class="photo-card">
+          <img src="images/closing.jpg" alt="Будущий Дворец и городская среда вечером" width="2400" height="1635" class="photo-tall" loading="lazy" decoding="async" />
+          <div class="photo-scrim"></div>
+          <div class="closing-overlay">
+            <p class="kicker">11 / Финал</p>
+            <h2 class="display-title mt-4">Сохраняем важное.<br />Создаём новое.</h2>
+            <a href="#top" class="pill-btn">Вернуться наверх</a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="name">ДДЮТ × СИНГУЛЯРИТИ</div>
+          <div>Чебоксары, Президентский бульвар, 14</div>
+        </div>
+        <div class="footer-team">
+          <div class="kicker mb-5">Команда проекта</div>
+          <div class="footer-team-grid">
+            <div class="footer-person">
+              <strong>Руслан Баширов</strong>
+              <span>Руководитель кампуса в Чебоксарах</span>
+              <a href="mailto:r.bashirov@skyeng.ru">r.bashirov@skyeng.ru</a>
+            </div>
+            <div class="footer-person">
+              <strong>Семён Удяков</strong>
+              <span>Архитектор, автор концепции кампуса</span>
+              <a href="mailto:semyona@mail.ru">semyona@mail.ru</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-links">
+          <a href="http://www.chebddut.ru/" target="_blank" rel="noopener noreferrer">Официальный сайт ДДЮТ ↗</a>
+          <a href="https://singularity.academy/college" target="_blank" rel="noopener noreferrer">Сайт СИНГУЛЯРИТИ ↗</a>
+        </div>
+        <p class="footer-disclaimer">Концепция является первым приближением. Пространственные решения и состав функций могут уточняться на следующих этапах проектирования.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
